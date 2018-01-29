@@ -27,7 +27,7 @@ This Page describes the upcomming development and things TODO.
 * Remove all remaining global variables
 
 
-
+# Wish List
 * Replace duplicate code where applicable, e.g. ``ccnl_iottlv_varlenint`` vs. ``ccnl_ndntlv_varlenint``
 * Make use of uint{8,16,32}_t and int{8,16,32}_t where applicable over general use of int
 * Replace unsafe function calls, e.g. strcpy vs. strncpy

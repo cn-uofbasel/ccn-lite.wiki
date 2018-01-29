@@ -34,3 +34,7 @@ This Page describes the upcomming development and things TODO.
 * Replace magic numbers with constants 
 * Introduce sizeof(int32_t) (or the desired size) for memcpy calls over, e.g. a plain ``memcpy(destination, source, 4);``
 * Reduce number of ambiguous return codes, i.e. there are functions which just return 0 for basically everything
+
+# Wish List Features
+* Extend NDN Support
+  * Provide support for "Strategy Choice Table" (basically a mapping of different forwarders for different namespaces)

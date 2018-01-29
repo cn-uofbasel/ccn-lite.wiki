@@ -25,3 +25,12 @@ This Page describes the upcomming development and things TODO.
   * Search for possible bufferoverruns
 
 * Remove all remaining global variables
+
+
+
+* Replace duplicate code where applicable, e.g. ``ccnl_iottlv_varlenint`` vs. ``ccnl_ndntlv_varlenint``
+* Make use of uint{8,16,32}_t and int{8,16,32}_t where applicable over general use of int
+* Replace unsafe function calls, e.g. strcpy vs. strncpy
+* Replace magic numbers with constants 
+* Introduce sizeof(int32_t) (or the desired size) for memcpy calls over a plain ``memcpy(destination, source, 4);``
+* Reduce number of ambiguous return codes, i.e. there are functions which just return 0 for basically everything

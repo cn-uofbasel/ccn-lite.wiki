@@ -16,11 +16,12 @@ This Page describes the upcomming development and things TODO.
 
 * Code for MGMT must be updated
 
-* Check for corner cases:
-  * Test with broken packets (maybe Fuzzing)
-  * Search for possible bufferoverruns
-
-
   * Either remove NDNTLV code or change entire MGMT to NDNTLV
+
+* Check for corner cases:
+
+  * Test with broken packets (maybe Fuzzing)
+
+  * Search for possible bufferoverruns
 
 * Remove all remaining global variables

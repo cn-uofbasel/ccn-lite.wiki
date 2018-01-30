@@ -34,6 +34,7 @@ This Page describes the upcomming development and things TODO.
 * Replace magic numbers with constants 
 * Introduce sizeof(int32_t) (or the desired size) for memcpy calls over, e.g. a plain ``memcpy(destination, source, 4);``, make use of ``size_t``
 * Reduce number of ambiguous return codes, i.e. there are functions which just return 0 for basically everything
+* Introduce style guide and naming conventions
 
 # Wish List Features
 * Extend NDN Support

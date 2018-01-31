@@ -14,7 +14,7 @@ This Page describes the upcomming development and things TODO.
 
   * Replace with static memory, allocated outside (before function call) and hand over pointers.
 
-* Code for MGMT must be updated
+* Code for MGMT must be updated (see: https://github.com/cn-uofbasel/ccn-lite/issues/158)
 
   * Either remove NDNTLV code or change entire MGMT to NDNTLV
 

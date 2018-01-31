@@ -43,5 +43,5 @@ This Page describes the upcomming development and things TODO.
 # Discussion Topics:
 * Freeze NFN-scala and release a last NFN-enabled CCN-lite version.
   * Remove NFN code from CCN-lite. This would reduce complexity and enhance usability for the core users.
-  * NFN will be continued in PiCN using new Syntax and single build system.  
+  * NFN will be continued in PiCN using new Syntax and single executable.  
 

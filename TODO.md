@@ -34,11 +34,12 @@ This Page describes the upcomming development and things TODO.
 
 * Reduce number of ambiguous return codes, i.e. there are functions which just return 0 for basically everything (see PROJECTS)
 
+* Replace unsafe function calls, e.g. strcpy vs. strncpy (see PROJECTS)
+
 
 # Wish List
 * Replace duplicate code where applicable, e.g. ``ccnl_iottlv_varlenint`` vs. ``ccnl_ndntlv_varlenint``
 * Make use of uint{8,16,32}_t and int{8,16,32}_t where applicable over general use of int
-* Replace unsafe function calls, e.g. strcpy vs. strncpy
 * Introduce sizeof(int32_t) (or the desired size) for memcpy calls over, e.g. a plain ``memcpy(destination, source, 4);``, make use of ``size_t``
 
 

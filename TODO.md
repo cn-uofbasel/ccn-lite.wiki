@@ -4,7 +4,7 @@ This Page describes the upcomming development and things TODO.
 
 * Automatic Build and functionality testing must be "recreated" (sth like Travis)
 
-  * Build test, call cmake.
+  * Build test, call cmake (DONE, see semaphoreci)
 
   * Simple packet transmission and forwarding test over two nodes
 

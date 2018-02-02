@@ -28,15 +28,17 @@ This Page describes the upcomming development and things TODO.
 
 * Remove all remaining global variables
 
+* Introduce style guide and naming conventions (SEE PROJECTS)
+
+* Replace magic numbers with constants  (see PROJECTS)
+
 
 # Wish List
 * Replace duplicate code where applicable, e.g. ``ccnl_iottlv_varlenint`` vs. ``ccnl_ndntlv_varlenint``
 * Make use of uint{8,16,32}_t and int{8,16,32}_t where applicable over general use of int
 * Replace unsafe function calls, e.g. strcpy vs. strncpy
-* Replace magic numbers with constants  (see PROJECTS)
 * Introduce sizeof(int32_t) (or the desired size) for memcpy calls over, e.g. a plain ``memcpy(destination, source, 4);``, make use of ``size_t``
 * Reduce number of ambiguous return codes, i.e. there are functions which just return 0 for basically everything
-* Introduce style guide and naming conventions (SEE PROJECTS)
 
 # Wish List Features
 * Extend NDN Support

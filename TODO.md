@@ -5,16 +5,18 @@ This Page describes the upcomming development and things TODO.
 * Automatic Build and functionality testing must be "recreated" (sth like Travis)
 
   * Build test, call cmake (DONE, see semaphoreci)
+  
+  * Unit tests (see PROJECTS)
 
   * Simple packet transmission and forwarding test over two nodes
 
   * Simple NFN test?
 
-* For IoT Scenarios, use of malloc should be reduced.
+* For IoT Scenarios, use of malloc should be reduced (see PROJECTS).
 
   * Replace with static memory, allocated outside (before function call) and hand over pointers.
 
-* Code for MGMT must be updated (see: https://github.com/cn-uofbasel/ccn-lite/issues/158)
+* Code for MGMT must be updated (see PROJECTS)
 
   * Either remove NDNTLV code or change entire MGMT to NDNTLV
 
@@ -31,10 +33,10 @@ This Page describes the upcomming development and things TODO.
 * Replace duplicate code where applicable, e.g. ``ccnl_iottlv_varlenint`` vs. ``ccnl_ndntlv_varlenint``
 * Make use of uint{8,16,32}_t and int{8,16,32}_t where applicable over general use of int
 * Replace unsafe function calls, e.g. strcpy vs. strncpy
-* Replace magic numbers with constants 
+* Replace magic numbers with constants  (see PROJECTS)
 * Introduce sizeof(int32_t) (or the desired size) for memcpy calls over, e.g. a plain ``memcpy(destination, source, 4);``, make use of ``size_t``
 * Reduce number of ambiguous return codes, i.e. there are functions which just return 0 for basically everything
-* Introduce style guide and naming conventions
+* Introduce style guide and naming conventions (SEE PROJECTS)
 
 # Wish List Features
 * Extend NDN Support

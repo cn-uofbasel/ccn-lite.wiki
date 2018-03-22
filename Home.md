@@ -9,4 +9,9 @@ See:
 [CCN-Lite TODO](https://github.com/cn-uofbasel/ccn-lite/wiki/TODO)
 
 # Mailing List:
+
+## List
+ccn-lite@maillist.unibas.ch 
+
+## Subscribe:
 https://www.maillist.unibas.ch/mailman/listinfo/ccn-lite

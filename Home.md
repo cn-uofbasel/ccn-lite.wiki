@@ -8,9 +8,9 @@ And please contribute with your own ideas or requirements.
 See:
 [CCN-Lite TODO](https://github.com/cn-uofbasel/ccn-lite/wiki/TODO)
 
-# Mailing List:
+# Mailing List
 
-## List
+## List:
 ccn-lite@maillist.unibas.ch 
 
 ## Subscribe:

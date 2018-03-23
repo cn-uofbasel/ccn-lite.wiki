@@ -16,4 +16,5 @@ You can write to the mailing list via
 
 ## Contributing to CCN-lite
 * [[Community processes]]
+* [[Guidelines for creating a good pull request]]
 * [[Development procedures]]

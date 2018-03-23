@@ -8,10 +8,9 @@ And please contribute with your own ideas or requirements.
 See:
 [CCN-Lite TODO](https://github.com/cn-uofbasel/ccn-lite/wiki/TODO)
 
-# Mailing List
+# Mailing list
+We run a mailing list where we discuss development related issues. Currently (March 2018) it is low traffic. You can subscribe here https://www.maillist.unibas.ch/mailman/listinfo/ccn-lite
 
-## List:
-ccn-lite@maillist.unibas.ch 
+You can write to the mailing list via
 
-## Subscribe:
-https://www.maillist.unibas.ch/mailman/listinfo/ccn-lite
+   ccn-lite@maillist.unibas.ch 

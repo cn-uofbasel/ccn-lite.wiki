@@ -1,5 +1,5 @@
 
-1. Check if your code follows the Coding Conventions (TODO). If the code does not comply these style rules, your code will not be merged.
+1. Check if your code follows the [Coding conventions](https://github.com/cn-uofbasel/ccn-lite/wiki/Coding-coventions) (TODO). If the code does not comply these style rules, your code will not be merged.
 
 1. Create a new branch in your own fork for every new feature or fix. Then create the pull request from this branch, once you completed your task (feature or fix). Every commit in this branch will be added to the pull request. Use labels to classify your pull request (only maintainers can assign labels). See also the guideline for creating a good pull request (TODO).
 

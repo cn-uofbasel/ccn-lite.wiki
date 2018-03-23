@@ -1,5 +1,5 @@
 
-1. Check if your code follows the [Coding conventions](https://github.com/cn-uofbasel/ccn-lite/wiki/Coding-coventions) (TODO). If the code does not comply these style rules, your code will not be merged.
+1. Check if your code follows the [coding conventions](https://github.com/cn-uofbasel/ccn-lite/wiki/Coding-coventions). If the code does not comply these style rules, your code will not be merged.
 
 1. Create a new branch in your own fork for every new feature or fix. Then create the pull request from this branch, once you completed your task (feature or fix). Every commit in this branch will be added to the pull request. Use labels to classify your pull request (only maintainers can assign labels). See also the [guidelines for creating a good pull request](https://github.com/cn-uofbasel/ccn-lite/wiki/Guidelines-for-creating-a-good-pull-request).
 
@@ -27,5 +27,3 @@
    in a reasonable manner before merging.
 
 1. Closing an issue or pull request must always be accompanied by a comment indicating why it gets closed.
-
-1. TODO: Add information for adding new feature xyz which should be documented in the wiki

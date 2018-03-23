@@ -1,5 +1,4 @@
-* [Community processes]
-* [Development procedures]
+Welcome to the CCN-lite wiki!
 
 Don't hesitate to create an issue if you encounter any type of problem with CCN-lite!
 
@@ -15,3 +14,7 @@ We run a mailing list where we discuss development related issues. Currently (Ma
 You can write to the mailing list via
 
    ccn-lite@maillist.unibas.ch 
+
+## Contributing to CCN-lite
+* [[Community processes]]
+* [[Development procedures]]

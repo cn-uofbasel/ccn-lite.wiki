@@ -9,7 +9,7 @@
 
 1. Comments on a pull request should be added to the request itself, and **not** to the commit.
 
-1. Only CCN-lite maintainers have commit rights to the main RIOT repository. However, even they have to create pull requests to submit their changes. A RIOT contributor cannot acknowledge his own pull request. All current CCN-lite maintainers are listed in the wiki (Maintainers) TODO.
+1. Only CCN-lite maintainers have commit rights to the main RIOT repository. However, even they have to create pull requests to submit their changes. A RIOT contributor cannot acknowledge his own pull request. All current CCN-lite maintainers are listed in the wiki ([[Maintainers]]).
 
 1. Keep commits to the point, e.g., don't add whitespace/typo fixes to other code changes. If changes are layered, layer the patches.
 

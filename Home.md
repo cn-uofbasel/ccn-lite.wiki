@@ -1,14 +1,15 @@
-Welcome to the ccn-lite wiki!
+* [Community processes]
+* [Development procedures]
 
+Don't hesitate to create an issue if you encounter any type of problem with CCN-lite!
 
-
-Please join discussion about the development of ccn-lite.
+Please join our discussion about the development of ccn-lite.
 And please contribute with your own ideas or requirements. 
 
 See:
 [CCN-Lite TODO](https://github.com/cn-uofbasel/ccn-lite/wiki/TODO)
 
-# Mailing list
+## Mailing list
 We run a mailing list where we discuss development related issues. Currently (March 2018) it is low traffic. You can subscribe here https://www.maillist.unibas.ch/mailman/listinfo/ccn-lite
 
 You can write to the mailing list via

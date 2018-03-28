@@ -1,0 +1,2 @@
+**Q: Does CCN-lite support 8-bit MCUs on RIOT?**  
+A: Short answer, no. Most integer types in CCN-lite are {u}int32_t and need to be set to the (correct) size. This is already a todo item on our [[Roadmap]]

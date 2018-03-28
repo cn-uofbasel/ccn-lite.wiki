@@ -7,6 +7,8 @@ And please contribute with your own ideas or requirements.
 
 See: [[Roadmap]]
 
+We have also a [[Frequently asked questions]] page!
+
 ## Mailing list
 We run a mailing list where we discuss development related issues. Currently (March 2018) it is low traffic. You can subscribe here https://www.maillist.unibas.ch/mailman/listinfo/ccn-lite
 

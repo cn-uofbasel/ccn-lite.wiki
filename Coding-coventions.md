@@ -15,6 +15,11 @@ write
 int timeout = TIMEOUT_INTERVAL * USEC_PER_SEC;
 ```
 
+## Forward declarations
+Avoid using forward declarations where possible. Just #include the headers you need. For further information on this rationale please check the [Google Style Guide on C++](https://google.github.io/styleguide/cppguide.html#Forward_Declarations).
+
+
+
 ## git
 * Make one commit per change.  
 * The first line of the commit message describes the main feature of the commit.

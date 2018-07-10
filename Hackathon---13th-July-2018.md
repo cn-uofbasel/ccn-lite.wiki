@@ -44,7 +44,12 @@ struct ccnl_content_s* get(struct ccnl_prefix_s prefix);
 
 /** 
   * @brief Removes all entries from the content store
-  *
   */
 void clear();
+
+/** 
+  * @brief Checks if content under the given @p prefix is already stored
+  *  in the content store.
+  */
+bool has_prefix(struct ccnl_prefix_s prefix);
 ```

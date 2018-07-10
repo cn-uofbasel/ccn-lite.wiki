@@ -3,6 +3,8 @@
 * Data structures
 
 ## Participants
+* Cenk Gündogan (HAW)
+* Michael Frey (MSA Safety)
 
 ## Topics
 ### Unit tests in CCN-lite

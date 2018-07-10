@@ -13,7 +13,7 @@ The goal is to have [CMocka](https://cmocka.org/) ready for CCN-lite. Tests (and
 ### Data structures
 We want to start to refactor the interface for accessing various data structures across CCN-lite. One good starting point might be the content store. There is already a [ticket](https://github.com/cn-uofbasel/ccn-lite/issues/281) which discusses some ideas, such as callbacks and a unified interface for accessing the content store (and hence allow to provide different implementations).
 
-We should also think about making things const wherever it is possible. The content store will never alter prefix nor the content so there is no need to make them non-const.
+We should also think about making things const wherever it is possible. The content store will never alter prefix nor the content so there is no need to make them non-const (see also MISRA C:2004, rule 16.7 and MISRA C:2012, rule 8.13)
 
 #### Ideas
 ##### NDN-CPP
@@ -34,7 +34,7 @@ uint32_t size();
   * @return -1, if the content could not be added to the content store (no space?)
   * @return -2, if the content is already in the content store
   */
-int8_t add(struct ccnl_prefix_s prefix, struct ccnl_content_s content);
+int8_t add(const struct ccnl_prefix_s *prefix, const struct ccnl_content_s *content);
 
 /** 
   * @brief Returns the content of a given @p prefix
@@ -42,7 +42,7 @@ int8_t add(struct ccnl_prefix_s prefix, struct ccnl_content_s content);
   * @return Upon success the content object associated with the given 
   *   prefix, NULL otherwise
   */
-struct ccnl_content_s* get(struct ccnl_prefix_s prefix);
+const struct ccnl_content_s* get(const struct ccnl_prefix_s *prefix);
 
 /** 
   * @brief Removes all entries from the content store
@@ -55,7 +55,7 @@ void clear();
   * 
   * @note Does it make sense?
   */
-bool has_prefix(struct ccnl_prefix_s *prefix);
+bool has_prefix(const struct ccnl_prefix_s *prefix);
 
 /** 
   * @brief Removes the content associated with the given @p prefix from
@@ -63,5 +63,5 @@ bool has_prefix(struct ccnl_prefix_s *prefix);
   * 
   * @note Should the removed content be returned?
   */
-void remove(struct ccnl_prefix_s *prefix);
+void remove(const struct ccnl_prefix_s *prefix);
 ```

@@ -16,3 +16,29 @@ We want to start to refactor the interface for accessing various data structures
 #### Ideas
 ##### NDN-CPP
 I've thought it might be a good idea to look how NDN does it. The [Data API](http://named-data.net/doc/ndn-ccl-api/data.html) is a good starting point.
+
+##### API
+```C
+
+/** 
+  * @brief Returns the size of the content store
+  */
+uint32_t size();
+
+/** 
+  * @brief Adds content to the content store
+  *
+  * @return 0, if the operation was successful
+  * @return -1, if the content could not be added to the content store (no space?)
+  * @return -2, if the content is already in the content store
+  */
+int8_t add(struct ccnl_prefix_s prefix, struct ccnl_content_s content);
+
+/** 
+  * @brief Returns the content of a given @p prefix
+  *
+  * @return Upon success the content object associated with the given prefix, NULL otherwise
+  */
+struct ccnl_content_s* get(struct ccnl_prefix_s prefix);
+
+```

@@ -13,6 +13,8 @@ The goal is to have [CMocka](https://cmocka.org/) ready for CCN-lite. Tests (and
 ### Data structures
 We want to start to refactor the interface for accessing various data structures across CCN-lite. One good starting point might be the content store. There is already a [ticket](https://github.com/cn-uofbasel/ccn-lite/issues/281) which discusses some ideas, such as callbacks and a unified interface for accessing the content store (and hence allow to provide different implementations).
 
+We should also think about making things const wherever it is possible. The content store will never alter prefix nor the content so there is no need to make them non-const.
+
 #### Ideas
 ##### NDN-CPP
 I've thought it might be a good idea to look how NDN does it. The [Data API](http://named-data.net/doc/ndn-ccl-api/data.html) is a good starting point.
@@ -50,6 +52,16 @@ void clear();
 /** 
   * @brief Checks if content under the given @p prefix is already stored
   *  in the content store.
+  * 
+  * @note Does it make sense?
   */
-bool has_prefix(struct ccnl_prefix_s prefix);
+bool has_prefix(struct ccnl_prefix_s *prefix);
+
+/** 
+  * @brief Removes the content associated with the given @p prefix from
+  *  the content store.
+  * 
+  * @note Should the removed content be returned?
+  */
+void remove(struct ccnl_prefix_s *prefix);
 ```

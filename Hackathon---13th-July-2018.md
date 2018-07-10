@@ -1,6 +1,7 @@
 ## Agenda
 * Unit tests in CCN-lite
 * Data structures
+* Remove redundant (raw bytes) packet representation
 
 ## Participants
 * Cenk Gündogan (HAW)
@@ -65,3 +66,5 @@ bool has_prefix(const struct ccnl_prefix_s *prefix);
   */
 void remove(const struct ccnl_prefix_s *prefix);
 ```
+
+### Remove redundant (raw bytes) packet representation

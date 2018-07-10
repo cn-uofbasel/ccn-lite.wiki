@@ -37,8 +37,14 @@ int8_t add(struct ccnl_prefix_s prefix, struct ccnl_content_s content);
 /** 
   * @brief Returns the content of a given @p prefix
   *
-  * @return Upon success the content object associated with the given prefix, NULL otherwise
+  * @return Upon success the content object associated with the given 
+  *   prefix, NULL otherwise
   */
 struct ccnl_content_s* get(struct ccnl_prefix_s prefix);
 
+/** 
+  * @brief Removes all entries from the content store
+  *
+  */
+void clear();
 ```

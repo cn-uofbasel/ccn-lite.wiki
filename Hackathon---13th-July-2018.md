@@ -74,5 +74,6 @@ bool has_prefix(const struct ccnl_prefix_s *prefix);
   */
 void remove(const struct ccnl_prefix_s *prefix);
 ```
+We probably should also spend a few thoughts on life-cycle. Which unit is responsible for a single ``struct ccnl_content_s`` 'object' returned by a ``get()`` call for example.
 
 ### Remove redundant (raw bytes) packet representation

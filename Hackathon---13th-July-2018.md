@@ -2,6 +2,7 @@
 * Unit tests in CCN-lite
 * Data structures
 * Remove redundant (raw bytes) packet representation
+* Helper functions for creating interests and/or data
 
 ## Participants
 * Cenk Gündogan (HAW)

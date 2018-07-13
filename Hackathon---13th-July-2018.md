@@ -6,6 +6,7 @@
 
 ## Participants
 * Cenk Gündogan (HAW)
+* Christopher Scherb (UBAS)
 * Michael Frey (MSA Safety)
 
 ## Topics

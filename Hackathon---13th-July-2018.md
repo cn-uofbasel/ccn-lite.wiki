@@ -85,3 +85,25 @@ We probably should also spend a few thoughts on life-cycle. Which unit is respon
 * PR 285, [removed unused variable in get_pendint_dump](https://github.com/cn-uofbasel/ccn-lite/pull/285)
 * PR 287, [adds support for cmocka](https://github.com/cn-uofbasel/ccn-lite/pull/287) 
 * PR 286, [Update README-unix.md](https://github.com/cn-uofbasel/ccn-lite/pull/286) 
+
+
+
+# Create an InterestObject in ccn-lite: 
+
+* Use functions in ccnl-pkt/ccnl-pkt-builder
+* There are two types of packet crafting functions: 
+   * functions that returns an object which allocated memory (ccnl_mkInterestObject, ccnl_mkContentObject) 
+   * functions that uses preallocated memory (ccnl_mkInterest, ccnl_mkContent).
+
+## To create a new interest: 
+ * create a prefix: 
+      * struct ccnl_prefix_s *p = ccnl_URItoPrefix("/test/data", 0, NULL); // name, suite, chunknum
+ * create an interest object:
+      * struct ccnl_interest_s * i = ccnl_mkInterestObject(p, NULL); //prefix, options (NULL for default)
+ * create binary interest data using preallocated memory:
+      * char packet[CCNL_MAX_PACKET_SIZE]; int len; int off;
+      * ccnl_mkInterest(p, NULL, packet,  &int, &off);
+
+
+
+

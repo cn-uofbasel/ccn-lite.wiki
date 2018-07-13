@@ -105,7 +105,7 @@ We probably should also spend a few thoughts on life-cycle. Which unit is respon
       * ccnl_mkInterest(p, NULL, packet,  &len, &off); //prefix, options, out: packet, out: packetlen, offset?
 
 
-## To create a new content: 
+## To create a new interest/content object: 
  * create a prefix: 
       * struct ccnl_prefix_s *p = ccnl_URItoPrefix("/test/data", 0, NULL); // name, suite, chunknum
  * create an interest object:

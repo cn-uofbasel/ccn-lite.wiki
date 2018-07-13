@@ -85,7 +85,7 @@ We probably should also spend a few thoughts on life-cycle. Which unit is respon
 * PR 285, [removed unused variable in get_pendint_dump](https://github.com/cn-uofbasel/ccn-lite/pull/285)
 * PR 287, [adds support for cmocka](https://github.com/cn-uofbasel/ccn-lite/pull/287) 
 * PR 286, [Update README-unix.md](https://github.com/cn-uofbasel/ccn-lite/pull/286) 
-
+* PR 288, [adds script for running clang-analyzer](https://github.com/cn-uofbasel/ccn-lite/pull/288)
 
 
 # Create an InterestObject in ccn-lite: 

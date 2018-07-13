@@ -102,7 +102,7 @@ We probably should also spend a few thoughts on life-cycle. Which unit is respon
       * struct ccnl_interest_s * i = ccnl_mkInterestObject(p, NULL); //prefix, options (NULL for default)
  * create binary interest data using preallocated memory:
       * char packet[CCNL_MAX_PACKET_SIZE]; int len; int off;
-      * ccnl_mkInterest(p, NULL, packet,  &int, &off); //prefix, options, out: packet, out: packetlen, offset?
+      * ccnl_mkInterest(p, NULL, packet,  &len, &off); //prefix, options, out: packet, out: packetlen, offset?
 
 
 ## To create a new content: 
@@ -111,7 +111,7 @@ We probably should also spend a few thoughts on life-cycle. Which unit is respon
  * create an interest object:
       * struct ccnl_interest_s * i = ccnl_mkContentObject(p, "payload", 7, NULL); //prefix, payload, payloadlen, options (NULL for default)
  * create binary interest data using preallocated memory:
-      * char packet[CCNL_MAX_PACKET_SIZE]; int len; int off;
-      * ccnl_mkContent(p, "payload", 7, NULL, packet,  &int, &off);//prefix, payload, payloadlen, options, out: packet, out: packetlen, offset?
+      * char packet[CCNL_MAX_PACKET_SIZE]; char tmp[CCNL_MAX_PACKET_SIZE]; int len; int contentpos; int off;
+      * ccnl_mkContent(p, "payload", 7, packet, &len, &contentpos, &off, NULL);//prefix, payload, payloadlen, options, out: packet, out: packetlen, out: contentoffset, out: offset, options ?
 
 

@@ -108,9 +108,9 @@ We probably should also spend a few thoughts on life-cycle. Which unit is respon
 ## To create a new content object: 
  * create a prefix: 
       * struct ccnl_prefix_s *p = ccnl_URItoPrefix("/test/data", 0, NULL); // name, suite, chunknum
- * create an interest object:
+ * create an content object:
       * struct ccnl_content_s * i = ccnl_mkContentObject(p, "payload", 7, NULL); //prefix, payload, payloadlen, options (NULL for default)
- * create binary interest data using preallocated memory:
+ * create binary content data using preallocated memory:
       * char packet[CCNL_MAX_PACKET_SIZE]; char tmp[CCNL_MAX_PACKET_SIZE]; int len; int contentpos; int off;
       * ccnl_mkContent(p, "payload", 7, packet, &len, &contentpos, &off, NULL);//prefix, payload, payloadlen, options, out: packet, out: packetlen, out: contentoffset, out: offset, options ?
 

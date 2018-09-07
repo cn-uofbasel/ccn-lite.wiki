@@ -7,6 +7,7 @@ We've started to redesign the content store (CS) on our [last hackathon](https:/
 
 ## Agenda
 * provide a CS implementation which implements the new CS interface
+* unit tests in ``test/ccnl-cs`` should have for every available implementation their own setup/teardown function (where the ``ccnl_cs_opt_t`` struct is set with the function pointers of the implementation
 * integrate the CS redesign into CCN-lite
   * remove the current CS from ``ccnl_relay_t`` struct
   * replace calls to the CS in the ``ccnl_relay_t`` struct with calls to a new (temporary) global variable

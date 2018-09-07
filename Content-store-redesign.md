@@ -5,6 +5,10 @@ We've started to redesign the content store (CS) on our [last hackathon](https:/
 * reduce the size of the global ``ccnl_relay_t`` struct
 * allow to have different types of content store (a hash-map-based content store, a double linked-list, a statically memory-allocated content store (for iot devices), ...)
 
+## Design
+* Basically, we provide a ``ccnl_cs_opt_t`` struct which contains function pointers to add, remove, lookup functions of a concrete implementation
+* Functions in ``src/ccnl-cs/src/ccnl_cs.c`` provide generic checks (parameters are not null, etc.) for the concrete implementation before calling a concrete implementation
+
 ## Todo
 * provide a CS implementation which implements the new CS interface
 * unit tests in ``test/ccnl-cs`` should have for every available implementation their own setup/teardown function (where the ``ccnl_cs_opt_t`` struct is set with the function pointers of the concrete implementation)

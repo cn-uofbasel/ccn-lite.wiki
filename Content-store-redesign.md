@@ -23,3 +23,4 @@ Development currently takes place in Cenks fork of CCN-lite, to be precise in br
 
 ## Questions
 * Shall we add a function for dumping the content store to ``ccnl_cs_opt_t``, e.g. dumping to the command line or to a string? 
+* Lookup function should provide different comparing modes for prefix

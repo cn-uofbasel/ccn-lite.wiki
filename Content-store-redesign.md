@@ -9,7 +9,7 @@ We've started to redesign the content store (CS) on our [last hackathon](https:/
 * Basically, we provide a ``ccnl_cs_opt_t`` struct which contains function pointers to add, remove, lookup functions of a concrete implementation
 * Functions in ``src/ccnl-cs/src/ccnl_cs.c`` provide generic checks (parameters are not null, etc.) for the concrete implementation before calling a concrete implementation
 
-## Todo
+## Roadmap
 * provide a CS implementation which implements the new CS interface
 * unit tests in ``test/ccnl-cs`` should have for every available implementation their own setup/teardown function (where the ``ccnl_cs_opt_t`` struct is set with the function pointers of the concrete implementation)
 * integrate the CS redesign into CCN-lite
@@ -20,3 +20,6 @@ We've started to redesign the content store (CS) on our [last hackathon](https:/
 
 ## Development
 Development currently takes place in Cenks fork of CCN-lite, to be precise in branch [cs_refactoring](https://github.com/cgundogan/ccn-lite/tree/cs_refactoring). The workflow is that you create a branch based on Cenks feature branch and do a PR once you complete a feature of the CS. As soon we are ready to integrate the redesigned CS into CCN-lite Cenk will open a PR to the (main) CCN-lite repository.
+
+## Questions
+* Shall we add a function for dumping the content store to ``ccnl_cs_opt_t``, e.g. dumping to the command line or to a string? 

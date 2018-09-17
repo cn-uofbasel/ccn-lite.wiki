@@ -23,7 +23,7 @@ Development currently takes place in Cenks fork of CCN-lite, to be precise in br
 
 ## Problems & Challenges
 * Prefixes (``ccnl_prefix_s``) and content (``ccnl_contained_s``) are not a flat raw byte representation (contrary to the new name (``ccnl_cs_name_t``) and content (``ccnl_cs_content_t``) structs, hence we need a mechanism to marshall/unmarshall between these representations 
-* RIOT introduced functions for adding, removing and lookup up content. These function clash name-wise with functions defined in ``ccnl-cs.h``
+* The CCN-Lite module for RIOT introduced functions for adding, removing and lookup up content. These function clash name-wise with functions defined in ``ccnl-cs.h``
 
 ## Questions
 * Shall we add a function for dumping the content store to ``ccnl_cs_opt_t``, e.g. dumping to the command line or to a string? 

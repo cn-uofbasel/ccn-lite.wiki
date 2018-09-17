@@ -21,8 +21,9 @@ We've started to redesign the content store (CS) on our [last hackathon](https:/
 ## Development
 Development currently takes place in Cenks fork of CCN-lite, to be precise in branch [cs_refactoring](https://github.com/cgundogan/ccn-lite/tree/cs_refactoring). The workflow is that you create a branch based on Cenks feature branch and do a PR once you complete a feature of the CS. As soon we are ready to integrate the redesigned CS into CCN-lite Cenk will open a PR to the (main) CCN-lite repository.
 
-## Challenges
+## Problems & Challenges
 * Prefixes (``ccnl_prefix_s``) and content (``ccnl_contained_s``) are not a flat raw byte representation (contrary to the new name (``ccnl_cs_name_t``) and content (``ccnl_cs_content_t``) structs, hence we need a mechanism to marshall/unmarshall between these representations 
+* RIOT introduced functions for adding, removing and lookup up content. These function clash name-wise with functions defined in ``ccnl-cs.h``
 
 ## Questions
 * Shall we add a function for dumping the content store to ``ccnl_cs_opt_t``, e.g. dumping to the command line or to a string? 

@@ -36,3 +36,23 @@ Development currently takes place in Cenks fork of CCN-lite, to be precise in br
 |ccnl_fwd_handleContent|check for duplicate content   |   |   |
 |ccnl_fwd_handleInterest|retrieving content|   |   |
 |   |   |   |   |
+
+### ccnl-relay.c
+|   |   |   |   |
+|---|---|---|---|
+|   |   |   |   |
+
+### ccnl-unix.c
+|   |   |   |   |
+|---|---|---|---|
+|   |   |   |   |
+
+### ccnl-localrpc.c
+|   |   |   |   |
+|---|---|---|---|
+|   |   |   |   |
+
+### ccnl-mgmt.c
+|   |   |   |   |
+|---|---|---|---|
+|   |   |   |   |

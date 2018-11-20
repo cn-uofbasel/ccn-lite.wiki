@@ -28,6 +28,7 @@ Development currently takes place in Cenks fork of CCN-lite, to be precise in br
 ## Questions
 * Shall we add a function for dumping the content store to ``ccnl_cs_opt_t``, e.g. dumping to the command line or to a string? 
 * Lookup function should provide different comparing modes for prefix
+* The "old" ccnl_content_remove function returns the removed object (?), should investigate if this is still really necessary (the element to be removed is passed to the function in the first place)
 
 ## Modules
 ### ccnl-fwd.c
@@ -43,7 +44,7 @@ Development currently takes place in Cenks fork of CCN-lite, to be precise in br
 |ccnl_content_remove   |   |   |   |
 |ccnl_content_add2cache   |   |   |   |
 |ccnl_content_serve_pending   |   |  analyze |   |
-|ccnl_cs_dump   | print content store  |   |   |
+|ccnl_cs_dump   | print content store  |   |  done |
 |ccnl_cs_remove2 |   |   |   |
 |ccnl_cs_lookup2 |   |   |   |
 

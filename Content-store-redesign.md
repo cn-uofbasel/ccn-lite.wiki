@@ -50,7 +50,7 @@ Development currently takes place in Cenks fork of CCN-lite, to be precise in br
 ### ccnl-localrpc.c
 |   |   |   |   |
 |---|---|---|---|
-|   |   |   |   |
+| rpc_cacheRemove|removing content from cache|   |   |
 
 ### ccnl-mgmt.c
 |   |   |   |   |

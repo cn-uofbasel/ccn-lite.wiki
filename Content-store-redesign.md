@@ -40,7 +40,13 @@ Development currently takes place in Cenks fork of CCN-lite, to be precise in br
 ### ccnl-relay.c
 |   |   |   |   |
 |---|---|---|---|
-|   |   |   |   |
+|ccnl_content_remove   |   |   |   |
+|ccnl_content_add2cache   |   |   |   |
+|ccnl_content_serve_pending   |   |  analyze |   |
+|ccnl_cs_dump   | print content store  |   |   |
+|ccnl_cs_remove2 |   |   |   |
+|ccnl_cs_lookup2 |   |   |   |
+
 
 ### ccnl-unix.c
 |   |   |   |   |

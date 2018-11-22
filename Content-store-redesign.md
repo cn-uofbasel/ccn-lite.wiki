@@ -47,6 +47,7 @@ Development currently takes place in Cenks fork of CCN-lite, to be precise in br
 |ccnl_cs_dump   | print content store  |   |  done |
 |ccnl_cs_remove2 |   |   |   |
 |ccnl_cs_lookup2 |   |   |   |
+|ccnl_do_ageing|  |   |  done |
 
 
 ### ccnl-unix.c

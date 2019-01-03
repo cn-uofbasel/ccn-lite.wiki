@@ -10,7 +10,7 @@ See: [[Roadmap]]
 We have also a [[Frequently asked questions]] page!
 
 ## Mailing list
-We run a mailing list where we discuss development related issues. Currently (March 2018) it is low traffic. You can subscribe by sending an empty mail to [mailto:ccn-lite-join@maillist.unibas.ch].
+We run a mailing list where we discuss development related issues. Currently (March 2018) it is low traffic. You can subscribe by sending an empty mail to [mailto:ccn-lite-join@maillist.unibas.ch ccn-lite-join@maillist.unibas.ch].
 
 To unsubscribe send an empty mail to ccn-lite-leave@maillist.unibas.ch (mailto:ccn-lite-leave@maillist.unibas.ch).
 

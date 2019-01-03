@@ -18,6 +18,8 @@ You can write to the mailing list via
 
    ccn-lite@maillist.unibas.ch 
 
+Mailman (only within University of Basel Network): https://www.maillist.unibas.ch/mailman/listinfo/ccn-lite
+
 ## Contributing to CCN-lite
 * [[Community processes]]
 * [[Guidelines for creating a good pull request]]
